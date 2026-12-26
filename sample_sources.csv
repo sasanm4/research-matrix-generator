@@ -1,0 +1,5 @@
+title,url,publisher,date,type,key_claim,notes
+Sample official documentation,https://example.com/docs,Example Org,2026-12-01,official,Sample claim about product limits,Synthetic sample row
+Sample news article,https://example.com/news,Example News,2026-12-10,media,Sample claim about a release date,Synthetic sample row
+Sample blog post,https://example.com/blog,Example Blog,,blog,Sample opinion claim,Synthetic sample row - no date
+Sample forum thread,https://example.com/forum,Example Forum,2026-11-15,forum,Sample user report,Synthetic sample row
